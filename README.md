@@ -57,3 +57,7 @@ NightLite waits 0.8 seconds so the mouse can settle after your click. It then se
 - **Case lights can go dark too.** NightLite doesn't control lighting itself, but some RGB software can turn the
   lights off together with the display. With that option on in MSI Center, one click darkens both the screen and the
   case. Without it, the lights stay on.
+
+## License
+
+[MIT](LICENSE)
