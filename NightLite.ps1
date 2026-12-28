@@ -17,6 +17,6 @@ $SC_MONITORPOWER = [IntPtr]0xF170
 $MONITOR_OFF     = [IntPtr]2
 
 # Give the mouse a moment to settle after the click, so it doesn't wake the display again.
-Start-Sleep -Milliseconds 800
+Start-Sleep -Milliseconds 1500
 
 [NightLite.Display]::PostMessage($HWND_BROADCAST, $WM_SYSCOMMAND, $SC_MONITORPOWER, $MONITOR_OFF) | Out-Null

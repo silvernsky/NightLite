@@ -19,7 +19,7 @@ Sleep would pause it, and waiting for the display timeout takes minutes. NightLi
 
 ## Features
 
-- **One click:** double-click the icon and the display goes dark in about a second.
+- **One click:** double-click the icon and the display goes dark after a short pause.
 - **Lights too, if you like:** pairs with RGB software that follows the display, such as MSI Center.
 - **Instant return:** move the mouse or press any key.
 - **Changes nothing:** no settings, registry entries or background process.
@@ -44,7 +44,7 @@ The shortcut points to this folder, so if you move the folder, delete the shortc
 
 ## How it works
 
-NightLite waits 0.8 seconds so the mouse can settle after your click. It then sends Windows the standard
+NightLite waits 1.5 seconds so the mouse can settle after your click. It then sends Windows the standard
 `SC_MONITORPOWER` message with the value `2` (display off), and exits.
 
 ## Good to know
